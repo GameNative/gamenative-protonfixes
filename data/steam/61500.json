@@ -15,11 +15,13 @@
   "schema": 1,
   "steps": [
     {
-      "name": "icodecs",
-      "op": "verb"
+      "op": "env",
+      "set": {
+        "WAYLANDDRV_FOCUS_LOSS": "0"
+      }
     }
   ],
   "store": "steam",
   "upstream": "gamefixes-steam/61500.py",
-  "upstreamCommit": "490f513"
+  "upstreamCommit": "1538c41"
 }

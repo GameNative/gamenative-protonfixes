@@ -1,0 +1,16 @@
+{
+  "coverage": "full",
+  "id": "17340",
+  "name": null,
+  "schema": 1,
+  "steps": [
+    {
+      "op": "env",
+      "set": {
+        "WINE_HIDE_AMD_CPU": "1"
+      }
+    }
+  ],
+  "store": "steam",
+  "upstream": "proton"
+}

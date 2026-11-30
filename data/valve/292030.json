@@ -1,9 +1,21 @@
 {
   "coverage": "full",
   "id": "292030",
-  "name": "The Witcher 3: Wild Hunt",
+  "name": "The Witcher 3: Wild Hunt - Remastered",
   "schema": 1,
   "steps": [
+    {
+      "desktopOnly": [
+        "disablenvapi"
+      ],
+      "flagNotes": {
+        "disablenvapi": "conditional upstream: try; open('/proc/modules'); not drivers.intersection({'nvidia', 'nouveau', 'nova'})"
+      },
+      "flags": [
+        "disablenvapi"
+      ],
+      "op": "compat_config"
+    },
     {
       "appOverrides": {
         "setup*": {

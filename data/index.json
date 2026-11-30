@@ -260,7 +260,7 @@
       "coverage": "full",
       "file": "gog/1207658883.json",
       "name": "Age of Wonders",
-      "sha256": "175b6aa96cb0259cef410f23edc42dddd42996356f87e4a08b8b457596a3c14e"
+      "sha256": "069eb2284ad124be227d4ecfffc6666213f96d7ec40c1f00aecb457c8716b81b"
     },
     "gog/1207658930": {
       "coverage": "full",
@@ -668,7 +668,7 @@
       "coverage": "full",
       "file": "humble/ageofwonders.json",
       "name": "Age of Wonders",
-      "sha256": "01eed28e7d681668dac66c6e85939c431dad946889dd363d2365b7b06ab36917"
+      "sha256": "b495cb324920b5059baaabff644b6c56df635d160238ec4536b09a3645e35c47"
     },
     "steam/1017900": {
       "coverage": "full",
@@ -899,10 +899,10 @@
       "sha256": "4359a9a22fd4f51056c0f76d3861ea387b0e61ae034885641a54ca794bfa6edd"
     },
     "steam/1382330": {
-      "coverage": "full",
+      "coverage": "none",
       "file": "steam/1382330.json",
       "name": "Persona 5 Strikers",
-      "sha256": "d9fe1b78f07a94a7e297624567cf87d9d0eda76bc4610db2225da969b0fa8109"
+      "sha256": "d5305406dc7e2a2113171de6d8821a1354dd7f52f6ebf94a617e4e5d597fcfb1"
     },
     "steam/1392960": {
       "coverage": "full",
@@ -1349,10 +1349,10 @@
       "sha256": "5733211f8bb07b2c52c815598c672f746e60caa6705194c2dba68f26cbb7be9c"
     },
     "steam/231430": {
-      "coverage": "full",
+      "coverage": "partial",
       "file": "steam/231430.json",
       "name": "Company Of Heroes 2",
-      "sha256": "71cff8bf58e9ec4be8147399281f89c7edf6fac9d83a13f2f8651e13ff410a14"
+      "sha256": "29c95b9c31cae483e8a10137c879bf6c4d34b16095e05270dc456a40407f6455"
     },
     "steam/231990": {
       "coverage": "full",
@@ -1826,7 +1826,7 @@
       "coverage": "full",
       "file": "steam/356500.json",
       "name": "STAR WARS™ Galactic Battlegrounds Saga",
-      "sha256": "dbc7738504857035163ee5b9e7499d671b5ab568798c3fd497a46023272a0160"
+      "sha256": "0b3e3f1b02a21b00fa1d3d251c6e5c3dec24da6accad1a367515cd519451b256"
     },
     "steam/3590": {
       "coverage": "full",
@@ -2252,13 +2252,7 @@
       "coverage": "full",
       "file": "steam/61500.json",
       "name": "Age of Wonders",
-      "sha256": "990310b607a2d891c5a02cf4cbbef4908495450c7234770dc8abab4f787c4cbc"
-    },
-    "steam/6270": {
-      "coverage": "full",
-      "file": "steam/6270.json",
-      "name": "Ducati World Championship",
-      "sha256": "0057f496dec405638abf9b595e5d21be61d3621ee3e164b3538ad6ba90784eb2"
+      "sha256": "60a965cd653e3f575ab78e307d6eec54ca054e3fb86bcee09a28e4f7f573ba79"
     },
     "steam/627270": {
       "coverage": "full",
@@ -2878,12 +2872,6 @@
       "name": "Call Winetricks GUI",
       "sha256": "9513894f5d72af0f1c0dab17cdf60314c73c9fee4c9bb22b7e59d52605e23ae0"
     },
-    "zoomplatform/08d0018e-5ee1-40b7-95ff-35a06ba69191": {
-      "coverage": "full",
-      "file": "zoomplatform/08d0018e-5ee1-40b7-95ff-35a06ba69191.json",
-      "name": "Ducati World Championship",
-      "sha256": "0c8083c3e90bacef7b92f4c6e4246a4dd8114ea20cfb95b7510658ecc4b147cc"
-    },
     "zoomplatform/4bff76f4-566a-4714-b481-95d3343afe22": {
       "coverage": "full",
       "file": "zoomplatform/4bff76f4-566a-4714-b481-95d3343afe22.json",
@@ -2921,9 +2909,9 @@
       "sha256": "7cf296a6a4a322246ecde0dd6dda43fcd7e42f1c6cbd68d1566579adcc6e18c2"
     }
   },
-  "generatedAt": "2026-11-23T14:51:38Z",
+  "generatedAt": "2026-11-30T15:40:25Z",
   "schema": 1,
-  "upstreamCommit": "4e4f13bc11cee73d0a340a5893a71d6c24f82afe",
-  "upstreamDate": "2026-11-21T00:59:39-05:00",
+  "upstreamCommit": "89b49b5c49a0fd288f7e95b018364e839b978e4a",
+  "upstreamDate": "2026-11-28T16:34:48-05:00",
   "winetricksCommit": "f3890f670867b5ffbc3938726db45c0f7d16c8ba"
 }

@@ -1,0 +1,16 @@
+{
+  "coverage": "full",
+  "id": "939960",
+  "name": "Far Cry New Dawn",
+  "schema": 1,
+  "steps": [
+    {
+      "op": "env",
+      "set": {
+        "PROTON_SPOOF_STEAMINPUT_VIDPID": "1"
+      }
+    }
+  ],
+  "store": "steam",
+  "upstream": "proton"
+}

@@ -38,10 +38,10 @@
       "sha256": "1d2c5cd1706d3b9aabdcf9e325ea5b977770694aa7ea75ee992996abb7e90fbc"
     },
     "steam/1017900": {
-      "coverage": "full",
+      "coverage": "none",
       "file": "valve/1017900.json",
       "name": "Age of Empires: Definitive Edition",
-      "sha256": "6b520e2dd77842436799e64bbcf93d006e702affd7f3ac97540310ce3ebddeec"
+      "sha256": "a16c645e006d10e3c570bca7234e40c28cbe05885b1837c33cbaf4a5fe9e47b2"
     },
     "steam/1026680": {
       "coverage": "none",
@@ -208,8 +208,8 @@
     "steam/1233570": {
       "coverage": "none",
       "file": "valve/1233570.json",
-      "name": null,
-      "sha256": "655a6fd94de716e8de5b9e265b4fa5a5ae1adcf603ba4e57a649f988d0553fc6"
+      "name": "Mirror's Edge Catalyst",
+      "sha256": "e6e0a645ed470793fd6c0ca32034011d71b2b708dc38d4cf5c2bea28c2ccc74a"
     },
     "steam/1233880": {
       "coverage": "full",
@@ -372,6 +372,18 @@
       "file": "valve/1672970.json",
       "name": "Minecraft Dungeons",
       "sha256": "757ddaf3cb1dd56d6f889d1e4179deb6a454cd6bf1cfc8a61ffe07e6b8385293"
+    },
+    "steam/17300": {
+      "coverage": "full",
+      "file": "valve/17300.json",
+      "name": null,
+      "sha256": "4114f4e86c10977d04ff3bf2379e162c5bf8a67d27730cf0699a7776255ee8db"
+    },
+    "steam/17340": {
+      "coverage": "full",
+      "file": "valve/17340.json",
+      "name": null,
+      "sha256": "24bb8b95d190d1309922f9802ca7946cf7959baf674f7732210b0a84bb31fe9d"
     },
     "steam/1761380": {
       "coverage": "none",
@@ -571,6 +583,12 @@
       "name": "Galactic Arms Race",
       "sha256": "e65cfba065c9c7620e69a9160aa9a4a9668a4e0b628d896044d50e500304e081"
     },
+    "steam/250900": {
+      "coverage": "full",
+      "file": "valve/250900.json",
+      "name": "The Binding of Isaac: Rebirth",
+      "sha256": "ef5e406d2952e6da1fe773906f255ab1a92981095ae4c83b10919fe3a46f83f8"
+    },
     "steam/255220": {
       "coverage": "none",
       "file": "valve/255220.json",
@@ -682,14 +700,20 @@
     "steam/292030": {
       "coverage": "full",
       "file": "valve/292030.json",
-      "name": "The Witcher 3: Wild Hunt",
-      "sha256": "76714709a83eefcc48d6c95da238d701b5d4839ec8c6a6d4185bbf657700d863"
+      "name": "The Witcher 3: Wild Hunt - Remastered",
+      "sha256": "e7d151e761e6c52daa333e2b0ef874cba4ae4e5210b727ae33005b951cbc151d"
     },
     "steam/2963870": {
       "coverage": "full",
       "file": "valve/2963870.json",
       "name": null,
       "sha256": "e1654b7d0dfc9d50e9add3cedee06a7dfe11ff6de909f0357ddce0a8817b607f"
+    },
+    "steam/297860": {
+      "coverage": "full",
+      "file": "valve/297860.json",
+      "name": "Split/Second",
+      "sha256": "0de3e7fa191ce6a4377dac1428727cfa3d9ec5898835522c488a82fa84181dad"
     },
     "steam/298110": {
       "coverage": "full",
@@ -720,12 +744,6 @@
       "file": "valve/3328910.json",
       "name": "MySims Kingdom",
       "sha256": "05dc75ea51860c4827a379cdee938dfe4064c6a75597c496572c733fecdf88ca"
-    },
-    "steam/337000": {
-      "coverage": "none",
-      "file": "valve/337000.json",
-      "name": "Deus Ex: Mankind Divided",
-      "sha256": "8535c39d8a6e3e32982570e4e7ee564afd5fd9536bc69206af18c6a5aa32c20a"
     },
     "steam/3495730": {
       "coverage": "none",
@@ -852,6 +870,12 @@
       "file": "valve/420290.json",
       "name": "Blackwake",
       "sha256": "9413bbaffb90385b1698e6878167b5f5c6c2f26982102d81224a808918bd2369"
+    },
+    "steam/4212480": {
+      "coverage": "full",
+      "file": "valve/4212480.json",
+      "name": null,
+      "sha256": "2ba7a0d2682f2808b91dbecaa870fa7fb2af90f90612620a2ca3ac7b8a121650"
     },
     "steam/4249100": {
       "coverage": "full",
@@ -1008,6 +1032,12 @@
       "file": "valve/521890.json",
       "name": "Hello Neighbor",
       "sha256": "e68f751881f505d4c636e2db9b8d687e5a4736190d999aeeef637fca7a32d35d"
+    },
+    "steam/522020": {
+      "coverage": "full",
+      "file": "valve/522020.json",
+      "name": "Blue Effect VR",
+      "sha256": "90070055a0f3a4c06aafb4899fe9afad4ccd2c838f77ec39a433e7ab815d65f0"
     },
     "steam/524220": {
       "coverage": "full",
@@ -1231,6 +1261,12 @@
       "name": "Age of Empires III: Definitive Edition",
       "sha256": "ff1cc272d390dfd70a53e3c9e1a9f8318d5b62d209dfda61f0cb22c329e5d10f"
     },
+    "steam/939960": {
+      "coverage": "full",
+      "file": "valve/939960.json",
+      "name": "Far Cry New Dawn",
+      "sha256": "4448b7a6e3ae75d6e3fd98c66bda53c93032ace872a165b729f3055977609452"
+    },
     "steam/962130": {
       "coverage": "none",
       "file": "valve/962130.json",
@@ -1262,7 +1298,7 @@
       "sha256": "967b31024bebc1ae30f9159bc67eff55285a1928e9c6539314384884bfa0cf33"
     }
   },
-  "generatedAt": "2026-11-16T12:56:25Z",
+  "generatedAt": "2026-11-30T15:44:01Z",
   "schema": 1,
   "unparsed": [
     {
@@ -1276,6 +1312,6 @@
   ],
   "upstream": "ValveSoftware/Proton",
   "upstreamBranch": "proton_11.0",
-  "upstreamCommit": "1f089f5",
-  "upstreamDate": "2026-11-10T17:26:20-08:00"
+  "upstreamCommit": "e78e123",
+  "upstreamDate": "2026-11-20T15:01:11+02:00"
 }

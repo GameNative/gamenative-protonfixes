@@ -1,5 +1,5 @@
 {
-  "coverage": "full",
+  "coverage": "none",
   "id": "1017900",
   "name": "Age of Empires: Definitive Edition",
   "schema": 1,
@@ -9,7 +9,6 @@
         "noopwr"
       ],
       "flags": [
-        "nomfdxgiman",
         "noopwr"
       ],
       "op": "compat_config"

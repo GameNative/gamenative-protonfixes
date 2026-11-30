@@ -1,5 +1,5 @@
 {
-  "coverage": "full",
+  "coverage": "partial",
   "id": "231430",
   "name": "Company Of Heroes 2",
   "schema": 1,
@@ -7,9 +7,27 @@
     {
       "name": "ucrtbase2019",
       "op": "verb"
+    },
+    {
+      "op": "unsupported",
+      "reason": "depends on an unsupported condition: any() over a runtime iterable",
+      "source": "any(arg.lower() == '-refresh' for arg in sys.argv)",
+      "step": {
+        "append": "-refresh",
+        "op": "launch_args"
+      }
+    },
+    {
+      "op": "unsupported",
+      "reason": "depends on an unsupported condition: any() over a runtime iterable",
+      "source": "any(arg.lower() == '-refresh' for arg in sys.argv)",
+      "step": {
+        "append": "120",
+        "op": "launch_args"
+      }
     }
   ],
   "store": "steam",
   "upstream": "gamefixes-steam/231430.py",
-  "upstreamCommit": "d05cc89"
+  "upstreamCommit": "a863e77"
 }

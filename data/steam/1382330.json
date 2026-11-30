@@ -1,25 +1,16 @@
 {
-  "coverage": "full",
+  "coverage": "none",
   "id": "1382330",
   "name": "Persona 5 Strikers",
-  "notes": [
-    "only applies to Intel hybrid CPUs"
-  ],
-  "override": "tools/protonfixes/overrides/steam/1382330.json",
   "schema": 1,
   "steps": [
     {
       "op": "unsupported",
-      "reason": "pins the game to the Intel P-cores (taskset) from the host CPU topology",
-      "source": "",
-      "when": [
-        {
-          "intel_hybrid": true
-        }
-      ]
+      "reason": "reads the host file /proc/cpuinfo",
+      "source": "with open('/proc/cpuinfo') as f:\n    cpu_info = f.readlines()\n    is_intel = False\n\n    for line in cpu_info:\n        if line.startswith('vendor_id') and 'GenuineIntel' in line:\n            is_intel = True\n            break\n\n    # Return None if not Intel CPU\n    if not is_intel:\n        return None\n\n    # Set is_intel back to false in case the generation test fails\n    is_intel = False\n    for line in cpu_info:\n        if line.startswith('model'):\n            for code in INTEL_GEN_MODEL_CODES:\n                if f': {code}' in line:\n                    is_intel = True\n                    break\n        if is_intel:\n            break\n\n    # Return None if CPU is not in supported generations\n    if not is_intel:\n        return None\n\n    # If the test succeeds, we proceed to return a list of P-cores in the CPU\n    # Start by checking the number of CPU cores\n    cpu_count = os.cpu_count()\n    if cpu_count is None:\n        return None\n\n    p_cores: list[int] = []\n    for core in range(1, cpu_count, 2):\n        try:\n            with open(\n                f'/sys/devices/system/cpu/cpu{core}/topology/core_cpus_list'\n            ) as core_file:\n                core_type = core_file.read().strip()\n                thread_list = core_type.split('-')\n\n                if len(thread_list) == 2:\n                    p_cores.extend([int(thread_list[0]), int(thread_list[1])])\n        except FileNotFoundError:\n            # If the core_type file doesn't exist, we can't determine core type\n            return None\n\n    if not p_cores:\n        return None\n\n    return (p_cores[0], p_cores[-1])"
     }
   ],
   "store": "steam",
   "upstream": "gamefixes-steam/1382330.py",
-  "upstreamCommit": "70bdd8a"
+  "upstreamCommit": "59819f3"
 }
