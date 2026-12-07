@@ -5,7 +5,7 @@
       "store": "umu"
     }
   ],
-  "coverage": "full",
+  "coverage": "partial",
   "id": "582660",
   "name": "Black Desert Online",
   "schema": 1,
@@ -17,6 +17,57 @@
       "when": [
         {
           "nosteam": true
+        }
+      ]
+    },
+    {
+      "op": "unsupported",
+      "reason": "calls shutil.copyfileobj()",
+      "source": "shutil.copyfileobj(response, f)",
+      "when": [
+        {
+          "fileMissing": "${install}/PASupport.dll"
+        },
+        {
+          "nosteam": true
+        }
+      ]
+    },
+    {
+      "op": "unsupported",
+      "reason": "Raise statement",
+      "source": "raise ValueError('the server did not send a DLL')",
+      "when": [
+        {
+          "fileMissing": "${install}/PASupport.dll"
+        },
+        {
+          "nosteam": true
+        }
+      ]
+    },
+    {
+      "action": "move",
+      "from": "${install}/PASupport.dll.download",
+      "op": "file",
+      "to": "${install}/PASupport.dll",
+      "when": [
+        {
+          "fileMissing": "${install}/PASupport.dll"
+        },
+        {
+          "nosteam": true
+        }
+      ]
+    },
+    {
+      "op": "dll_override",
+      "overrides": {
+        "PASupport": "d"
+      },
+      "when": [
+        {
+          "nosteam": false
         }
       ]
     },
@@ -41,5 +92,5 @@
   ],
   "store": "steam",
   "upstream": "gamefixes-steam/582660.py",
-  "upstreamCommit": "97e668d"
+  "upstreamCommit": "625dab1"
 }

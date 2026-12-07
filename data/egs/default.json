@@ -1,5 +1,5 @@
 {
-  "coverage": "full",
+  "coverage": "partial",
   "launchOptions": [],
   "schema": 1,
   "steps": [
@@ -8,13 +8,18 @@
       "op": "verb"
     },
     {
-      "hive": "HKLM",
-      "key": "Software\\Classes\\com.epicgames.launcher",
-      "op": "registry",
-      "values": {}
+      "op": "unsupported",
+      "reason": "depends on an unsupported condition: unknown helper util.regedit_key_exists()",
+      "source": "util.regedit_key_exists('HKCR\\\\com.epicgames.launcher')",
+      "step": {
+        "hive": "HKLM",
+        "key": "Software\\Classes\\com.epicgames.launcher",
+        "op": "registry",
+        "values": {}
+      }
     }
   ],
   "store": "egs",
   "upstream": "gamefixes-egs/default.py",
-  "upstreamCommit": "9361196"
+  "upstreamCommit": "ab319e8"
 }

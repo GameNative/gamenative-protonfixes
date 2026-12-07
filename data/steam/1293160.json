@@ -1,0 +1,31 @@
+{
+  "coverage": "none",
+  "id": "1293160",
+  "name": "The Medium",
+  "schema": 1,
+  "steps": [
+    {
+      "op": "unsupported",
+      "reason": "Path.open()",
+      "source": "with system_reg.open(encoding='utf-8', errors='replace') as reg:\n    for line in reg:\n        if line.startswith('['):\n            match = RENDER_KEY.match(line)\n            guid = match.group(1) if match else None\n        elif guid:\n            match = STATE_VALUE.match(line)\n            if match and int(match.group(1), 16) & 1:\n                ids.add(wwise_device_id(guid))",
+      "when": [
+        {
+          "fileExists": "${prefix}/system.reg"
+        }
+      ]
+    },
+    {
+      "op": "unsupported",
+      "reason": "Path.glob() with a recursive or runtime pattern",
+      "source": "for profile in profiles:\n    try:\n        data = bytearray(profile.read_bytes())\n        offset = audio_device_offset(data)\n        if offset is None:\n            continue\n        (device,) = struct.unpack_from('<q', data, offset)\n        if device == DEFAULT_DEVICE or (device & 0xFFFFFFFF) in devices:\n            continue\n        struct.pack_into('<q', data, offset, DEFAULT_DEVICE)\n        profile.write_bytes(data)\n        log.info(\n            f'Reset the saved audio output {device & 0xFFFFFFFF:#010x} '\n            'to the default device; no such device in this prefix'\n        )\n    except (OSError, struct.error) as e:\n        log.warn(f'Could not check the audio output in {profile}: {e}')",
+      "when": [
+        {
+          "fileExists": "${prefix}/system.reg"
+        }
+      ]
+    }
+  ],
+  "store": "steam",
+  "upstream": "gamefixes-steam/1293160.py",
+  "upstreamCommit": "fbdf2cf"
+}

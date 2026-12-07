@@ -2,7 +2,7 @@
   "defaults": {
     "egs": {
       "file": "egs/default.json",
-      "sha256": "2c1db2e30522b7a978e2114ded1ac7ff4302028ea28d2492b3da36587ba65014"
+      "sha256": "519bdfe61da797e35388ba9bcd06b0594b7e38213823184c058ba479f4ec34d6"
     },
     "gog": {
       "file": "gog/default.json",
@@ -176,13 +176,13 @@
       "coverage": "full",
       "file": "egs/b22ce34b4ce0408c97a888554447479b.json",
       "name": "BioShock 2 Remastered",
-      "sha256": "e3aa194dcf95902a9304eb4eb4dbedf3c9e69f97f87d1b2f48233b285d25776a"
+      "sha256": "b9ac69d17b13ca0a75eebf11896525eefe5b49e72b6531e7727f1700d1998961"
     },
     "egs/bc2c95c6ff564a16b26644f1d3ac3c55": {
       "coverage": "full",
       "file": "egs/bc2c95c6ff564a16b26644f1d3ac3c55.json",
       "name": "BioShock Remastered",
-      "sha256": "7e5a2bb457ed7ef9fcef61c1fe1aff7a3d02b0c596bdf174619efbdc996e2500"
+      "sha256": "e55c92008ddda8ddea7cff90619b3c4b9e92c87e1394148b36f80b7dccdc5025"
     },
     "egs/umu-50620": {
       "coverage": "full",
@@ -440,7 +440,7 @@
       "coverage": "full",
       "file": "gog/1439656515.json",
       "name": "BioShock Remastered",
-      "sha256": "02c8b3cd12000ea6536cbff830362a8aaeb6781dc0591ee7f39e14b8c67ecd8d"
+      "sha256": "e6b5b703d6a97a80767c744c489d0a9685e786f4b8b74bfc3de8a29766276cf4"
     },
     "gog/1441704824": {
       "coverage": "full",
@@ -476,7 +476,7 @@
       "coverage": "full",
       "file": "gog/1482265668.json",
       "name": "BioShock 2 Remastered",
-      "sha256": "94dca56223bd80831d9fa78630e65b0f21e707368a840d2ecd38f17708374c7a"
+      "sha256": "67eb5635605d5a57b4b2542d156ceac7a882ac91925cea9213b92b48b6ee3246"
     },
     "gog/1495134320": {
       "coverage": "full",
@@ -572,7 +572,7 @@
       "coverage": "full",
       "file": "gog/1806891286.json",
       "name": "BioShock 2",
-      "sha256": "6286cd5846ef64ec258cbc792d091696ddcc97867d17fc8182d08c0cc93efe07"
+      "sha256": "cdf68a5e0d6dd9a2f04946e2f7e1dc98df52fdd773757a9bd93885f9a263cc13"
     },
     "gog/1828104558": {
       "coverage": "full",
@@ -626,7 +626,7 @@
       "coverage": "full",
       "file": "gog/2022341186.json",
       "name": "BioShock",
-      "sha256": "47fa58a1d8bfe2e962fa94ac3347f3d99501dfea42427b25025b270f2dd1884a"
+      "sha256": "73b95a59c709bb75583f9c4fd3c5b00f1b73bc93c498f0595e4a1b442445c5c2"
     },
     "gog/2042701637": {
       "coverage": "full",
@@ -874,6 +874,12 @@
       "name": "Ship Graveyard Simulator",
       "sha256": "7004d94d2989094310de63cabefacc58813f3e0fcd2fcb06e0e730d8ddfddd08"
     },
+    "steam/1293160": {
+      "coverage": "none",
+      "file": "steam/1293160.json",
+      "name": "The Medium",
+      "sha256": "383e66090fe013332051e59b430b312cadb2bfbed81459a63587c7563a24b26f"
+    },
     "steam/1293830": {
       "coverage": "full",
       "file": "steam/1293830.json",
@@ -1064,7 +1070,7 @@
       "coverage": "full",
       "file": "steam/1716740.json",
       "name": "1716740",
-      "sha256": "402edadccd1f2e263de53ff1d0e345708c694107d8e17e23e4d82357401d1b9d"
+      "sha256": "c5884731d76cd0631c5c07719530af668050f539ba902c784f198040fe0ede93"
     },
     "steam/1795390": {
       "coverage": "full",
@@ -1280,13 +1286,13 @@
       "coverage": "full",
       "file": "steam/22330.json",
       "name": "22330",
-      "sha256": "55dba68059d97d64745cc0b67cfeac13d4838f3a553fd8cdf26d1841eb159bb3"
+      "sha256": "1ebf58535efb3a9d9abc49e4ebbf81e80cfeec732fdf5c9f29acc4b4240744e8"
     },
     "steam/22370": {
       "coverage": "full",
       "file": "steam/22370.json",
       "name": "Fallout 3: Game of the Year Edition",
-      "sha256": "e973857a2e631e97edefdef55667649e3d9947462793fec482c8181fa7091258"
+      "sha256": "17cc556da56281727ece4da42bb893de7469224cf745cccea01f8b153e9c98a0"
     },
     "steam/223710": {
       "coverage": "full",
@@ -1304,7 +1310,7 @@
       "coverage": "full",
       "file": "steam/22380.json",
       "name": "Fallout: New Vegas Ultimate Edition",
-      "sha256": "4b8a8e0821502a5764ff326b1067350ab91b364ed71c56bb7850adbb162c75fd"
+      "sha256": "f070eecdfc42caf11151e09e6d15920f535148a03fcd35a11eb073995c0c3e9d"
     },
     "steam/2246340": {
       "coverage": "full",
@@ -1346,7 +1352,7 @@
       "coverage": "full",
       "file": "steam/230410.json",
       "name": "Warframe",
-      "sha256": "5733211f8bb07b2c52c815598c672f746e60caa6705194c2dba68f26cbb7be9c"
+      "sha256": "d9a9ba1a7db9761e48cc718932f46580e4d9acbd925a24b9cbf75f5a95e707eb"
     },
     "steam/231430": {
       "coverage": "partial",
@@ -1544,7 +1550,7 @@
       "coverage": "full",
       "file": "steam/2623190.json",
       "name": "2623190",
-      "sha256": "f8d5853dd4e8ae6fcdaa8fad2f50e3136c8ab3276119216e24052b52702bb0cf"
+      "sha256": "916630c1898dff78960be6829b60b9ed470e792dcbe9926b3ce29734d2c61de3"
     },
     "steam/266840": {
       "coverage": "full",
@@ -1684,6 +1690,12 @@
       "name": "Tex Murphy: Overseer",
       "sha256": "ea6f6a95af365723a5a107cf54a5fb892bd4e43b05468c4e52883588e50acd75"
     },
+    "steam/306130": {
+      "coverage": "full",
+      "file": "steam/306130.json",
+      "name": "The Elder Scrolls Online",
+      "sha256": "3d08920db18af9ae0d358658b41c9b299fb9d3545ff77dde7f952eeee4014018"
+    },
     "steam/307780": {
       "coverage": "full",
       "file": "steam/307780.json",
@@ -1731,6 +1743,12 @@
       "file": "steam/312780.json",
       "name": "Way of the Samurai 4",
       "sha256": "f89213d649e96bd7dc02248e50ca74679bfeb9fcf4484f271e42f25c74baceea"
+    },
+    "steam/31870": {
+      "coverage": "full",
+      "file": "steam/31870.json",
+      "name": "Nancy Drew Dossier: Lights, Camera, Curses!",
+      "sha256": "974eeece8b3fb2821d19edb5dbeac741826d0e61314941a5461fdb30e384ce4a"
     },
     "steam/321040": {
       "coverage": "full",
@@ -1898,7 +1916,7 @@
       "coverage": "full",
       "file": "steam/377160.json",
       "name": "Fallout 4",
-      "sha256": "cbd1660325c35c50ac83994c9841948d5fcdf76f4a2289695f9b94ff5e58b277"
+      "sha256": "c8a7f35f32e2d94cf8a581a701a673158c41a2e07b8065a3d0209e3f3bba23b8"
     },
     "steam/377840": {
       "coverage": "full",
@@ -2018,13 +2036,13 @@
       "coverage": "full",
       "file": "steam/409710.json",
       "name": "BioShock Remastered",
-      "sha256": "53eb7b5f5d39518250a102af5c8abc6c36e36e44ba64dbbae3658e8e4c3db925"
+      "sha256": "bb976d7b9e8350397fd58f442fa224fc7f20fc5a8bd71f6c3b889de88211d4b7"
     },
     "steam/409720": {
       "coverage": "full",
       "file": "steam/409720.json",
       "name": "BioShock 2 Remastered",
-      "sha256": "6f7bd9f3f8147a60575c62e2fe9ff8e3f60d59d70b8a051e9c3e1bd5d70bc57e"
+      "sha256": "6e6a83040ac9d907814c6cd28658522b6f8d502b3e17e1e73d3ce5caf28268c2"
     },
     "steam/410900": {
       "coverage": "full",
@@ -2156,7 +2174,7 @@
       "coverage": "full",
       "file": "steam/489830.json",
       "name": "The Elder Scrolls V: Skyrim Special Edition",
-      "sha256": "3e009c7082aeaf60d9eb1dd2da64f35d1e8db1432d02d38cdac7aa5f1ff30143"
+      "sha256": "9a8d8631070a4d2414dab5a263b127b21b0a7d6f60d95b1d9b9ab0f8cd96d2f8"
     },
     "steam/49520": {
       "coverage": "full",
@@ -2219,10 +2237,10 @@
       "sha256": "5b06ab3919cd717d0dd1bf388228dbca99e09d0736bc0e6ca5e269a6beb09e0e"
     },
     "steam/582660": {
-      "coverage": "full",
+      "coverage": "partial",
       "file": "steam/582660.json",
       "name": "Black Desert Online",
-      "sha256": "dc22d98f1ee096a174db1b7fb8ccc8da956a02d69542c3292f26e6ca8d604154"
+      "sha256": "974e8feb930c8279884959cb3763a48eb28c6ee43742a721c6956cd5ef695f1c"
     },
     "steam/593600": {
       "coverage": "full",
@@ -2372,7 +2390,7 @@
       "coverage": "full",
       "file": "steam/72850.json",
       "name": "72850",
-      "sha256": "df009b37824c2ab87d4a452d39978473f5bf611f9c7ae1964ffcb39898abba4d"
+      "sha256": "80774a2dc74949d9048a7f395ef89f862172b51caa2f1cd93b62e41167ff29cf"
     },
     "steam/729040": {
       "coverage": "full",
@@ -2402,7 +2420,7 @@
       "coverage": "full",
       "file": "steam/7670.json",
       "name": "BioShock",
-      "sha256": "a3cd2b20be75368c21420d8a582cf4811015209341e67be2aa7e352be4a5f188"
+      "sha256": "52f8cf7ea64d0631bbfa01b477f6a79b2faae5161afae497c26d214662cee217"
     },
     "steam/773370": {
       "coverage": "full",
@@ -2456,7 +2474,7 @@
       "coverage": "full",
       "file": "steam/8850.json",
       "name": "BioShock 2",
-      "sha256": "e3789b099dc28046eef469973835530b9213ec4f10c200021e2ad3fb6c36d069"
+      "sha256": "d8bed1a27e55df693163b1dcba21f8cafe86d298c1a73b19e05bfe8d2de53a93"
     },
     "steam/893180": {
       "coverage": "full",
@@ -2699,10 +2717,10 @@
       "sha256": "40b9f1d3016f5a7edfe372daa2ca6e360a2c91447e6d6a00af69142705c3416d"
     },
     "umu/umu-582660": {
-      "coverage": "full",
+      "coverage": "partial",
       "file": "umu/umu-582660.json",
       "name": "Black Desert Online",
-      "sha256": "d1e1200c48c2d6d905c2d6eb772d5f8ff4720b185dd524da8ff92019d08c207b"
+      "sha256": "a9fb9aa080675186a6a8393b5ead10fddcd7608fc9d24ad6aa2d2d33d083b98c"
     },
     "umu/umu-aa2": {
       "coverage": "full",
@@ -2909,9 +2927,9 @@
       "sha256": "7cf296a6a4a322246ecde0dd6dda43fcd7e42f1c6cbd68d1566579adcc6e18c2"
     }
   },
-  "generatedAt": "2026-11-30T15:40:25Z",
+  "generatedAt": "2026-12-07T15:38:52Z",
   "schema": 1,
-  "upstreamCommit": "89b49b5c49a0fd288f7e95b018364e839b978e4a",
-  "upstreamDate": "2026-11-28T16:34:48-05:00",
+  "upstreamCommit": "ab319e85c5745a45bfb6ee8588e536dd57e196b8",
+  "upstreamDate": "2026-12-06T18:23:19-05:00",
   "winetricksCommit": "f3890f670867b5ffbc3938726db45c0f7d16c8ba"
 }

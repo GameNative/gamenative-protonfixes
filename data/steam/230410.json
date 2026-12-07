@@ -13,9 +13,15 @@
     {
       "name": "hidewineexports=enable",
       "op": "verb"
+    },
+    {
+      "op": "env",
+      "set": {
+        "WAYLANDDRV_FOCUS_LOSS": "0"
+      }
     }
   ],
   "store": "steam",
   "upstream": "gamefixes-steam/230410.py",
-  "upstreamCommit": "73c5586"
+  "upstreamCommit": "0edb54c"
 }

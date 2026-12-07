@@ -1,11 +1,11 @@
 # protonfixes import report
 
-- umu-protonfixes commit: `89b49b5c49a0fd288f7e95b018364e839b978e4a`
+- umu-protonfixes commit: `ab319e85c5745a45bfb6ee8588e536dd57e196b8`
 - winetricks commit: `f3890f670867b5ffbc3938726db45c0f7d16c8ba`
-- upstream fix files: 480 (363 real files, 117 symlinks; `__init__.py` is not imported; each `default.py` becomes `<store>/default.json`)
-- documents written: 481 (363 canonical, 118 aliases)
-- coverage: full 477, partial 3, none 1
-- coverage from the converter alone (before overrides): full 464, partial 7, none 10
+- upstream fix files: 483 (366 real files, 117 symlinks; `__init__.py` is not imported; each `default.py` becomes `<store>/default.json`)
+- documents written: 484 (366 canonical, 118 aliases)
+- coverage: full 477, partial 5, none 2
+- coverage from the converter alone (before overrides): full 464, partial 9, none 11
 - hand-ported overrides: 13 files, 12 applied to 16 documents
 - full documents whose verbs are all supported too: 416
 
@@ -17,9 +17,9 @@
 | egs | 27 | 6 | 21 | 27 | 0 | 0 |
 | gog | 79 | 27 | 52 | 79 | 0 | 0 |
 | humble | 1 | 0 | 1 | 1 | 0 | 0 |
-| steam | 317 | 298 | 19 | 313 | 3 | 1 |
+| steam | 320 | 301 | 19 | 314 | 4 | 2 |
 | ubisoft | 7 | 0 | 7 | 7 | 0 | 0 |
-| umu | 43 | 30 | 13 | 43 | 0 | 0 |
+| umu | 43 | 30 | 13 | 42 | 1 | 0 |
 | zoomplatform | 6 | 2 | 4 | 6 | 0 | 0 |
 
 ## Unsupported step reasons (canonical documents)
@@ -27,18 +27,25 @@
 | count | reason |
 |---|---|
 | 2 | depends on an unsupported condition: any() over a runtime iterable |
+| 1 | Path.open() |
+| 1 | Path.glob() with a recursive or runtime pattern |
 | 1 | reads the host file /proc/cpuinfo |
 | 1 | subscript of Module |
 | 1 | calls os.listdir() |
+| 1 | calls shutil.copyfileobj() |
+| 1 | Raise statement |
 
 ## Partial and none documents
 
 | document | coverage | name | reasons |
 |---|---|---|---|
+| steam/1293160 | none | The Medium | Path.open(); Path.glob() with a recursive or runtime pattern |
 | steam/1382330 | none | Persona 5 Strikers | reads the host file /proc/cpuinfo |
 | steam/231430 | partial | Company Of Heroes 2 | depends on an unsupported condition: any() over a runtime iterable |
 | steam/23460 | partial | Ceville | subscript of Module |
 | steam/40970 | partial | Stronghold Crusader HD | calls os.listdir() |
+| steam/582660 | partial | Black Desert Online | calls shutil.copyfileobj(); Raise statement |
+| umu/umu-582660 (alias of steam/582660) | partial | Black Desert Online | calls shutil.copyfileobj(); Raise statement |
 
 ## Hand-ported overrides (`tools/protonfixes/overrides/`)
 

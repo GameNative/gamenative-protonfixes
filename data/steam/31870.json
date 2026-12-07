@@ -1,0 +1,15 @@
+{
+  "coverage": "full",
+  "id": "31870",
+  "name": "Nancy Drew Dossier: Lights, Camera, Curses!",
+  "schema": 1,
+  "steps": [
+    {
+      "name": "corefonts",
+      "op": "verb"
+    }
+  ],
+  "store": "steam",
+  "upstream": "gamefixes-steam/31870.py",
+  "upstreamCommit": "c81e0b9"
+}

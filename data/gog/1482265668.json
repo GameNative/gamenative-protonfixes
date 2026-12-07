@@ -15,21 +15,10 @@
     {
       "fsync": false,
       "op": "sync"
-    },
-    {
-      "hive": "HKLM",
-      "key": "System\\CurrentControlSet\\Services\\winebus",
-      "op": "registry",
-      "values": {
-        "DisableHidraw": {
-          "type": "REG_DWORD",
-          "value": "1"
-        }
-      }
     }
   ],
   "store": "gog",
   "umuId": "umu-409720",
   "upstream": "gamefixes-gog/umu-409720.py",
-  "upstreamCommit": "76ad49b"
+  "upstreamCommit": "859b083"
 }

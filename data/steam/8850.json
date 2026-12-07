@@ -15,20 +15,9 @@
     {
       "fsync": false,
       "op": "sync"
-    },
-    {
-      "hive": "HKLM",
-      "key": "System\\CurrentControlSet\\Services\\winebus",
-      "op": "registry",
-      "values": {
-        "DisableHidraw": {
-          "type": "REG_DWORD",
-          "value": "1"
-        }
-      }
     }
   ],
   "store": "steam",
   "upstream": "gamefixes-steam/8850.py",
-  "upstreamCommit": "76ad49b"
+  "upstreamCommit": "859b083"
 }

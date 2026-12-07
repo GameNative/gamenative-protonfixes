@@ -1,0 +1,15 @@
+{
+  "coverage": "full",
+  "id": "306130",
+  "name": "The Elder Scrolls Online",
+  "schema": 1,
+  "steps": [
+    {
+      "name": "d3dcompiler_47",
+      "op": "verb"
+    }
+  ],
+  "store": "steam",
+  "upstream": "gamefixes-steam/306130.py",
+  "upstreamCommit": "92a64ba"
+}
